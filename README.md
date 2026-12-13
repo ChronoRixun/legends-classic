@@ -3,6 +3,8 @@
 
 **Play X-Men Legends (2004) on PC, built from your own copies of the games.**
 
+**Community:** questions, bug reports and co-op partners on the [Ultimate Legends Discord](https://discord.gg/abQb3BjEkF).
+
 **Website:** [legends.aethyrion.org](https://legends.aethyrion.org) - screenshots, what you need, and how to start.
 
 X-Men Legends came out on consoles only. Its sequel, X-Men Legends II: Rise of Apocalypse, came to PC on the same
@@ -96,7 +98,7 @@ characters tuned against the original. 1.0 after a full hand-played run. [Full r
 ## Community, contributing and bug reports
 
 - **Website**: [legends.aethyrion.org](https://legends.aethyrion.org).
-- **Discord**: [discord.gg/tFxwHtZv8k](https://discord.gg/tFxwHtZv8k) - setup help, bug reports, co-op partners.
+- **Discord**: [discord.gg/abQb3BjEkF](https://discord.gg/abQb3BjEkF) - setup help, bug reports, co-op partners.
 - **Bug reports**: use the issue form (builder version, `_build\verify-report.json`, the end of `_build\builder.log`).
   Never attach the disc image, the build, saves or any game file, and no links to disc images or ROMs anywhere.
 - **Pull requests**: our code and our words only - see [CONTRIBUTING.md](CONTRIBUTING.md). A content guard runs on
